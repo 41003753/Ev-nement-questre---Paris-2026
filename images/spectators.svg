@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+<rect width="100%" height="100%" fill="#eef7f2"/>
+<g transform="translate(40,20) scale(1.05)">
+  <rect x="20" y="40" width="1120" height="320" rx="20" fill="#ffffff" stroke="#d0e8d8" stroke-width="6"/>
+  <g transform="translate(60,70)">
+    <circle cx="80" cy="60" r="28" fill="#ffdd99"/>
+    <rect x="130" y="40" width="700" height="40" rx="10" fill="#fff6e6"/>
+    <text x="140" y="68" font-size="22" font-family="Georgia" fill="#333">Spectateurs et ambiance</text>
+    <text x="80" y="160" font-size="20" font-family="Arial" fill="#666">Image vectorielle libre de droits — éléments stylisés pour usage pédagogique</text>
+  </g>
+</g>
+</svg>

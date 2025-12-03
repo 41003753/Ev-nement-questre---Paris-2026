@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Inscriptions — Concours d'Équitation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container">
+    <h1 class="site-title">Formulaire d'inscription</h1>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="evenement.html">Événement</a>
+      <a href="programme.html">Programme</a>
+      <a href="infos.html">Infos pratiques</a>
+      <a href="inscription.html">Inscriptions</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Inscrivez-vous</h2>
+      <p>Formulaire HTML simple — ce formulaire est statique et n'enverra pas de données sans back-end. Pour la remise, vous pouvez garder ce formulaire tel quel et expliquer dans la note que les données seront traitées côté serveur dans une version complète.</p>
+
+      <form action="#" method="post" onsubmit="alert('Formulaire de démonstration — aucune donnée envoyée'); return false;">
+        <label>Nom complet</label>
+        <input type="text" name="nom" required />
+
+        <label>Email</label>
+        <input type="email" name="email" required />
+
+        <label>Université / Club</label>
+        <input type="text" name="club" />
+
+        <label>Discipline</label>
+        <select name="discipline">
+          <option>Dressage</option>
+          <option>Saut d'obstacles</option>
+          <option>Équitation de loisir</option>
+        </select>
+
+        <label>Besoin d'accessibilité ? (précisez)</label>
+        <textarea name="accessibilite" rows="3"></textarea>
+
+        <button class="primary" type="submit">S'inscrire</button>
+        <p><small class="muted">Ce formulaire est un prototype statique (pas de back-end).</small></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

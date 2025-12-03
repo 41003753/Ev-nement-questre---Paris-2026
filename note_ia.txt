@@ -1,0 +1,15 @@
+Note explicative — Usage des outils d'intelligence artificielle
+
+Outils utilisés :
+- ChatGPT (assistante conversationnelle) : génération initiale des textes, structure des pages HTML et du fichier CSS.
+- Génération d'illustrations vectorielles simples (SVG) réalisées localement par script (libres de droits) — pas d'images protégées utilisées.
+
+Modifications manuelles effectuées (exemples) :
+- Reformulation de certains paragraphes pour mieux refléter mon propos (Manon) et le ton académique attendu.
+- Changements de titres et ajout d'une section "Remarques organisationnelles" dans le programme.
+- Corrections orthographiques et ajout de listes à puces pour améliorer la lisibilité.
+- Ajout des mentions sur les limites du formulaire statique.
+
+Remarques :
+- Les images fournies sont des illustrations vectorielles créées pour ce projet, elles sont libres de droits et peuvent être remplacées par des photos réelles libres de droits (Unsplash, Pexels, Pixabay...) si vous le souhaitez.
+- Avant dépôt final, personnaliser les éléments (contact, date, lieu exact) et vérifier la conformité de l'événement aux règles de sécurité.

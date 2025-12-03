@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="100%" height="100%" fill="#f8f6f0"/>
+<g transform="translate(100,150) scale(1.4)">
+  <ellipse cx="200" cy="380" rx="260" ry="90" fill="#d9e6d9"/>
+  <path d="M80 310 C 140 220, 320 200, 360 260 C 400 320, 360 360, 300 350 C 260 345, 200 360, 160 340 C 120 320, 80 310, 80 310 Z" fill="#8b5a2b"/>
+  <rect x="220" y="140" width="140" height="140" rx="30" ry="30" fill="#8b5a2b"/>
+  <circle cx="250" cy="170" r="10" fill="#000"/>
+  <path d="M130 320 C 100 260, 130 200, 220 180" stroke="#000" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <text x="10" y="480" font-size="36" font-family="Arial" fill="#444">Photo vectorielle: Cheval en profil</text>
+</g>
+</svg>
